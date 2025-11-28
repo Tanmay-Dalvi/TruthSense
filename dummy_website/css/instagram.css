@@ -1,0 +1,56 @@
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #fafafa;
+}
+header {
+  background: #fff;
+}
+.navbar {
+  box-shadow: 0 2px 8px #eee;
+}
+.btn-link {
+  color: #e1306c;
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn-link.active, .btn-link:focus {
+  color: #c13584;
+}
+.card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px #eee;
+}
+.card img, .card video {
+  border-radius: 12px;
+}
+.fw-bold {
+  font-weight: 700 !important;
+}
+.modal-content {
+  border-radius: 16px;
+}
+.fa-heart {
+  color: #e1306c;
+}
+.fa-comment {
+  color: #0095f6;
+}
+.fa-share {
+  color: #262626;
+}
+.fa-trash {
+  color: #dc3545;
+}
+.nav-tabs .nav-link.active {
+  background: #e1306c;
+  color: #fff;
+  border: none;
+}
+.nav-tabs .nav-link {
+  color: #e1306c;
+  border: none;
+}
+.user-post .btn, .user-reel .btn {
+  font-size: 0.9em;
+}

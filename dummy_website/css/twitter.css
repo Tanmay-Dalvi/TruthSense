@@ -1,0 +1,57 @@
+header {
+  background: #1da1f2;
+  color: #fff;
+  body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #e6ecf0;
+  }
+  .navbar {
+    box-shadow: 0 2px 8px #b3d8f7;
+  }
+  .btn-link {
+    color: #1da1f2;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn-link.active, .btn-link:focus {
+    color: #0d8ddb;
+  }
+  .card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px #b3d8f7;
+  }
+  .card img, .card video {
+    border-radius: 12px;
+  }
+  .fw-bold {
+    font-weight: 700 !important;
+  }
+  .modal-content {
+    border-radius: 16px;
+  }
+  .fa-heart {
+    color: #e0245e;
+  }
+  .fa-comment {
+    color: #1da1f2;
+  }
+  .fa-share {
+    color: #17bf63;
+  }
+  .fa-trash {
+    color: #dc3545;
+  }
+  .user-tweet .btn {
+    font-size: 0.9em;
+  }
+  max-width: 500px;
+  width: 100%;
+}
+.card-body p, .card-body .tweet-caption {
+  color: #222;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  text-align: left;
+  word-break: break-word;
+}

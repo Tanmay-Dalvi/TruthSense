@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "TruthSense",
+  "version": "1.0",
+  "description": "Smart Deepfake Detection System",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://localhost:5500/*",
+    "http://localhost:*/dummy_website/*",
+    "http://localhost:*/instagram.html",
+    "http://localhost:*/twitter.html"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "side_panel": {
+    "default_path": "side_panel.html"
+  },
+  "action": {
+    "default_title": "Open Deepfake Detector"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

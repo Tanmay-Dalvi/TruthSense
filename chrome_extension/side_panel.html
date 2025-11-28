@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthSense</title>
+    <script>
+        // Prevent any form submission or navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            document.addEventListener('submit', function(e) {
+                e.preventDefault();
+                return false;
+            });
+        });
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-width: 340px;
+            min-height: 520px;
+            background: #f6f3fa;
+            color: #3d2067;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-align: center;
+            margin-top: 38px;
+            color: #6a1b9a;
+            letter-spacing: 1px;
+        }
+        .slogan {
+            font-size: 1rem;
+            text-align: center;
+            margin-bottom: 32px;
+            color: #7c4dff;
+        }
+        .feature-card {
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(106,27,154,0.10);
+            margin-bottom: 22px;
+            padding: 22px 18px 18px 18px;
+            width: 90%;
+            max-width: 320px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 1.5px solid #e1bee7;
+        }
+        .feature-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #512da8;
+        }
+        .feature-desc {
+            font-size: 0.98rem;
+            margin-bottom: 6px;
+            color: #6a1b9a;
+            text-align: center;
+        }
+        .feature-how {
+            font-size: 0.92rem;
+            margin-bottom: 12px;
+            color: #9575cd;
+            text-align: center;
+        }
+        .modern-btn {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            background: #7c4dff;
+            color: #fff;
+            box-shadow: 0 2px 8px rgba(106,27,154,0.10);
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .modern-btn:hover {
+            background: #512da8;
+        }
+        .result-card {
+            margin-top: 14px;
+            padding: 14px 10px;
+            border-radius: 14px;
+            background: #f3e5f5;
+            box-shadow: 0 2px 8px rgba(106,27,154,0.08);
+            text-align: center;
+            color: #3d2067;
+            font-size: 1.08rem;
+            border: 1.5px solid #d1b3ff;
+            display: none;
+            min-height: 36px;
+        }
+        .result-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: #512da8;
+        }
+        .result-verdict {
+            font-size: 1.18rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .result-verdict.real {
+            color: #1b8a3d;
+        }
+        .result-verdict.fake {
+            color: #d32f2f;
+        }
+        .result-details {
+            font-size: 0.97rem;
+            color: #6a1b9a;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">TruthSense</div>
+    <div class="slogan">Smart Deepfake Detection System</div>
+    <div class="extension-desc" style="font-size:0.97rem; color:#6a1b9a; text-align:center; margin: 0 0 22px 0; max-width: 340px;">
+        TruthSense is a browser extension that empowers you to detect deepfakes and misinformation in images, audio, and news articles. Instantly analyze content for authenticity and get clear, AI-powered results—helping you stay informed and safe online.
+    </div>
+
+    <div class="feature-card">
+    <div class="feature-title">Image Deepfake Analysis</div>
+    <div class="feature-desc" style="font-size:0.93rem;">Identify AI-generated or altered visuals with advanced deepfake detection technology. Perfect for spotting fake or misleading images.</div>
+        <button class="modern-btn" id="analyzeBtn" type="button">Analyze Image</button>
+        <div class="result-card" id="imageResult"></div>
+    </div>
+    <div class="feature-card">
+    <div class="feature-title">Audio Deepfake Analysis</div>
+    <div class="feature-desc" style="font-size:0.93rem;">Analyze audio clips or voice recordings to detect synthetic or altered speech. Great for checking interviews, voice notes, or suspicious calls.</div>
+        <button class="modern-btn" id="analyzeAudioBtn" type="button">Analyze Audio</button>
+        <div class="result-card" id="audioResult"></div>
+    </div>
+    <div class="feature-card">
+    <div class="feature-title">News Authentication Checker</div>
+    <div class="feature-desc" style="font-size:0.93rem;">Check news headlines or images for credibility by comparing with trusted sources. Helps you spot fake news and misinformation quickly.</div>
+        <button class="modern-btn" id="analyzeNewsBtn" type="button">Check News</button>
+        <div id="newsOptions" style="display: none; margin: 10px 0; width: 100%; text-align: center;">
+            <div style="margin-bottom: 10px; display: flex; align-items: center; justify-content: center; gap: 16px;">
+                <input type="radio" id="textNews" name="newsType" value="text" checked>
+                <label for="textNews" style="margin: 0;">Text-based News</label>
+                <input type="radio" id="imageNews" name="newsType" value="image">
+                <label for="imageNews" style="margin: 0;">Image-based News</label>
+            </div>
+        </div>
+        <div class="result-card" id="newsResult"></div>
+    </div>
+
+    <script src="side_panel.js"></script>
+</body>
+</html>

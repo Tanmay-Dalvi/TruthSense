@@ -1,0 +1,25 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment Variables
+.env
+
+# Debug Output
+debug_images/
+*.log
+
+# IDEs
+.vscode/
+.idea/
